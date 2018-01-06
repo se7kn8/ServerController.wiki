@@ -20,4 +20,4 @@ This page will tell you, how you can run the ServerController from IntelliJ IDEA
 * Set *Use classpath of module* to *servercontroller-core_main*
 * Click on *OK*
 #### 5. Run
-* Clock on the green *Run*-Button.
+* Click on the green *Run*-Button.
