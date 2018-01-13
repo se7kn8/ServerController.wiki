@@ -2,7 +2,7 @@
 
 Here you can find some infoformation about the ServerController
 
-* Installation
+* [Installation](Normal-Installation)
   * [Run from IDE](Run-from-IDE)
 
 
